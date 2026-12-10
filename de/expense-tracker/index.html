@@ -1060,5 +1060,6 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 })();
 </script>
+<script id="play-src">(function(){try{var q=new URLSearchParams(location.search),r=document.referrer||"",s=q.get("utm_source"),m=q.get("utm_medium"),c=q.get("utm_campaign");if(!s){if(q.get("fbclid")){s="meta";m="fbclid";}else if(/instagram\./.test(r)){s="instagram";m="social";}else if(/(facebook\.|fb\.com)/.test(r)){s="facebook";m="social";}else if(/(youtube\.|youtu\.be)/.test(r)){s="youtube";m="social";}else if(/google\./.test(r)){s="google";m="organic";}else if(r&&r.indexOf(location.host)<0){s=new URL(r).host;m="referral";}else{s="nocito.app";m="direct";}}var ref="utm_source="+encodeURIComponent(s)+"&utm_medium="+encodeURIComponent(m||"web")+(c?"&utm_campaign="+encodeURIComponent(c):"");document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function(a){var u=new URL(a.href);if(u.searchParams.get("id")!=="com.nocito.app")return;u.searchParams.set("referrer",ref);a.href=u.toString();});}catch(e){}})();</script>
 </body>
 </html>
